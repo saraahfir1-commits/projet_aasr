@@ -1,0 +1,15 @@
+,IsolationForest,OneClassSVM,LOF,KMeans,Autoencodeur
+Bot,0.023,0.043,0.024,0.026,0.034
+DDoS,0.176,0.625,0.83,0.611,0.581
+DoS GoldenEye,0.139,0.746,0.471,0.71,0.616
+DoS Hulk,0.825,0.909,0.58,0.94,0.92
+DoS Slowhttptest,0.803,0.892,0.226,0.829,0.847
+DoS slowloris,0.563,0.612,0.267,0.446,0.593
+FTP-Patator,0.0,0.001,0.0,0.001,0.001
+Heartbleed,1.0,1.0,1.0,1.0,1.0
+Infiltration,0.778,0.667,0.417,0.556,0.583
+PortScan,0.001,0.013,0.076,0.01,0.01
+SSH-Patator,0.0,0.001,0.032,0.001,0.001
+Web Attack - Brute Force,0.049,0.05,0.063,0.001,0.002
+Web Attack - Sql Injection,0.0,0.048,0.095,0.0,0.0
+Web Attack - XSS,0.025,0.029,0.055,0.003,0.026

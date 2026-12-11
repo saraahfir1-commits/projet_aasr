@@ -1,0 +1,15 @@
+attaque,distance_au_normal,nb_lignes,rappel_moyen_5_modeles
+PortScan,0.636,5000,0.022
+Bot,0.954,1948,0.03
+Web Attack - Sql Injection,2.14,21,0.029
+Web Attack - XSS,7.079,652,0.028
+Web Attack - Brute Force,7.127,1470,0.033
+FTP-Patator,7.299,5000,0.001
+SSH-Patator,9.209,3219,0.007
+DDoS,17.462,5000,0.565
+DoS GoldenEye,24.771,5000,0.536
+Infiltration,44.503,36,0.6
+DoS Hulk,58.356,5000,0.835
+DoS Slowhttptest,637.726,5000,0.719
+Heartbleed,1059.574,11,1.0
+DoS slowloris,13093.914,5000,0.496
