@@ -16,7 +16,7 @@ Sous Linux ou macOS, activer l’environnement avec `source .venv/bin/activate`.
 
 ## Données
 
-Placer `echantillon.csv` à côté de `main.py` pour reproduire l’expérience avec l’échantillon fourni dans l’archive. L’échantillon est ignoré par Git.
+
 
 Pour reconstruire un échantillon, récupérer les CSV **MachineLearningCSV** de [CIC-IDS2017](https://www.unb.ca/cic/datasets/ids-2017.html) et les placer dans `data/`. En l’absence d’`echantillon.csv`, le chargement lit les CSV sous ce dossier, nettoie les données et génère le fichier. Les jeux de données bruts restent locaux.
 
@@ -35,7 +35,7 @@ Exécuter `main.py` avant `analyse_donnees.py` pour que l’analyse réutilise l
 ## Protocole et lecture des résultats
 
 - Le trafic normal est réparti entre apprentissage, validation et test selon des proportions d’environ 60 %, 20 % et 20 %. Les attaques de l’échantillon sont réservées au test principal.
-- La sélection de variables et la standardisation sont ajustées sur l’apprentissage. Le seuil est calibré sur la validation normale pour viser 5 % de faux positifs.
+- La sélection de variables et la standardisation sont ajustées uniquement  sur l’apprentissage. Le seuil est calibré sur la validation normale pour viser 5 % de faux positifs.
 - La validation à cinq plis réajuste le prétraitement sur chaque ensemble d’apprentissage et utilise un test fixe. L’étude de pollution garde aussi son propre test fixe pour comparer les quatre taux.
 - La colonne `PR_AUC` contient l’Average Precision (AP). Le temps d’inférence par ligne correspond au calcul des scores en lot.
 
