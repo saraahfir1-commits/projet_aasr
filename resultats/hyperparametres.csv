@@ -1,26 +1,26 @@
 modele,parametre,valeur,rappel,F1,PR_AUC,entrainement_s,ms_par_ligne
-IsolationForest,n_arbres,50,0.279,0.427,0.838,0.273,0.003
-IsolationForest,n_arbres,100,0.296,0.447,0.836,0.384,0.007
-IsolationForest,n_arbres,200,0.3,0.451,0.839,0.922,0.014
-IsolationForest,n_arbres,400,0.3,0.452,0.84,2.92,0.056
-OneClassSVM,nu,0.01,0.441,0.6,0.868,2.087,0.109
-OneClassSVM,nu,0.05,0.453,0.612,0.856,3.003,0.376
-OneClassSVM,nu,0.1,0.447,0.606,0.843,14.767,0.324
-OneClassSVM,nu,0.2,0.42,0.58,0.83,20.345,0.694
-OneClassSVM,gamma,scale,0.453,0.612,0.856,2.885,0.143
-OneClassSVM,gamma,0.001,0.438,0.597,0.85,2.759,0.137
-OneClassSVM,gamma,0.01,0.445,0.603,0.844,2.766,0.138
-OneClassSVM,gamma,0.1,0.473,0.63,0.848,3.262,0.173
-LOF,n_voisins,5,0.331,0.488,0.866,2.215,0.158
-LOF,n_voisins,20,0.362,0.521,0.869,2.983,0.157
-LOF,n_voisins,35,0.296,0.447,0.811,3.377,0.159
-LOF,n_voisins,50,0.272,0.418,0.832,3.151,0.167
-KMeans,n_groupes,2,0.409,0.568,0.845,0.74,0.001
-KMeans,n_groupes,4,0.411,0.57,0.861,1.085,0.001
-KMeans,n_groupes,8,0.421,0.58,0.879,2.574,0.001
-KMeans,n_groupes,16,0.425,0.585,0.871,4.953,0.001
-KMeans,n_groupes,32,0.449,0.607,0.871,7.594,0.001
-Autoencodeur,couches,"(16, 4, 16)",0.4,0.56,0.866,3.735,0.001
-Autoencodeur,couches,"(32, 8, 32)",0.424,0.584,0.873,13.228,0.002
-Autoencodeur,couches,"(64, 16, 64)",0.493,0.648,0.908,619.026,0.002
-Autoencodeur,couches,"(64, 32, 8, 32, 64)",0.466,0.624,0.904,36.503,0.002
+IsolationForest,n_arbres,50,0.279,0.427,0.838,0.229,0.002
+IsolationForest,n_arbres,100,0.296,0.447,0.836,0.384,0.003
+IsolationForest,n_arbres,200,0.3,0.451,0.839,0.705,0.007
+IsolationForest,n_arbres,400,0.3,0.452,0.84,1.439,0.022
+OneClassSVM,nu,0.01,0.441,0.6,0.868,0.904,0.031
+OneClassSVM,nu,0.05,0.453,0.612,0.856,1.894,0.134
+OneClassSVM,nu,0.1,0.447,0.606,0.843,7.352,0.278
+OneClassSVM,nu,0.2,0.42,0.58,0.83,15.996,0.595
+OneClassSVM,gamma,scale,0.453,0.612,0.856,2.965,0.139
+OneClassSVM,gamma,0.001,0.438,0.597,0.85,3.186,0.16
+OneClassSVM,gamma,0.01,0.445,0.603,0.844,2.893,0.135
+OneClassSVM,gamma,0.1,0.473,0.63,0.848,3.382,0.168
+LOF,n_voisins,5,0.331,0.488,0.866,2.323,0.162
+LOF,n_voisins,20,0.362,0.521,0.869,3.082,0.151
+LOF,n_voisins,35,0.296,0.447,0.811,3.499,2.53
+LOF,n_voisins,50,0.272,0.418,0.832,2.153,0.063
+KMeans,n_groupes,2,0.409,0.568,0.845,0.561,0.001
+KMeans,n_groupes,4,0.411,0.57,0.861,0.649,0.0
+KMeans,n_groupes,8,0.421,0.58,0.879,3.101,0.002
+KMeans,n_groupes,16,0.425,0.585,0.871,7.948,0.002
+KMeans,n_groupes,32,0.449,0.607,0.871,7.355,0.002
+Autoencodeur,couches,"(16, 4, 16)",0.4,0.56,0.866,3.447,0.001
+Autoencodeur,couches,"(32, 8, 32)",0.424,0.584,0.873,4.01,0.001
+Autoencodeur,couches,"(64, 16, 64)",0.493,0.648,0.908,53.189,0.002
+Autoencodeur,couches,"(64, 32, 8, 32, 64)",0.466,0.624,0.904,43.112,0.003
